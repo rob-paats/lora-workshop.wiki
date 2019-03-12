@@ -9,7 +9,7 @@ Blinking Light
       <a href="https://github.com/rob-paats/lora-workshop/wiki">Home <Previous</a>
     </th>
     <th>
-      <a href="">Next> Hello World</a>
+      <a href="https://github.com/rob-paats/lora-workshop/wiki/Helo-World">Next> Hello World</a>
     </th>
   </tr>
 </table>
